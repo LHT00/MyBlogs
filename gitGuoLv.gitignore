@@ -1,0 +1,15 @@
+# IDEA 专属
+.idea/
+*.iml
+*.iws
+*.ipr
+# 编译输出
+target/
+build/
+out/
+# 系统垃圾
+.DS_Store
+Thumbs.db
+# 日志/缓存
+*.log
+logs/
